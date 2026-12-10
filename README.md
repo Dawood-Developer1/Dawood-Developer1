@@ -1,11 +1,9 @@
-<!-- MUHAMMAD DAWOOD / PORTFOLIO PROFILE -->
+<!-- DAWOOD / OBSIDIAN PROFILE -->
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=DM+Mono&weight=500&size=25&duration=3000&pause=1000&color=FF3434&background=08080800&center=true&vCenter=true&width=1000&height=72&lines=I+build+digital+experiences.;Web+developer+%2F+digital+creator;Turning+ideas+into+thoughtful+websites.)](https://muhammad-dawood-eight.vercel.app/#home)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=1000&color=A78BFA&background=0D0B1600&center=true&vCenter=true&width=1000&height=80&lines=Dawood;Software+Developer;Building+ideas+into+software)](https://github.com/Dawood-Developer1)
 
-<img src="assets/portfolio-banner.svg" alt="Muhammad Dawood — web developer and digital creator" width="100%" />
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT_MY_SITE-FF3434?style=for-the-badge&labelColor=101010)](https://muhammad-dawood-eight.vercel.app/#home)
+<img src="assets/obsidian-banner.svg" alt="Dawood — Obsidian developer banner" width="100%" />
 
 </div>
 
@@ -13,86 +11,87 @@
 
 <div align="center">
 
-### I BUILD DIGITAL EXPERIENCES.
+### BUILDING THE DIGITAL WORLD, ONE PROJECT AT A TIME.
 
-Web developer focused on functional, modern, and visually considered experiences. I care about the details that make a website clear and easy to use, and I keep learning by building practical projects.
+Developer focused on practical software, thoughtful interfaces, and turning ambitious ideas into working products.
 
 </div>
 
 ![divider](./assets/divider.svg)
 
-### `01 / ABOUT`
+### `👾 whoami`
 
-![About Muhammad Dawood](./assets/whoami.svg)
+![Who am I](./assets/whoami.svg)
 
-![divider](./assets/divider.svg)
-
-### `02 / CURRENT FOCUS`
-
-![What I'm exploring](./assets/status.svg)
+> *"Code. Create. Inspire."*
 
 ![divider](./assets/divider.svg)
 
-### `03 / TOOLKIT`
+### `⚡ currently exploring`
+
+![Current Status](./assets/status.svg)
+
+![divider](./assets/divider.svg)
+
+### `🛠️ tech stack`
 
 <div align="center">
 
-[![HTML, CSS, Python, Tailwind CSS, PHP, MySQL](https://skillicons.dev/icons?i=html,css,python,tailwind,php,mysql&theme=dark)](https://muhammad-dawood-eight.vercel.app/#skills)
+[![Tech Stack](https://skillicons.dev/icons?i=php,mysql,js,html,css,tailwind,electron,git,github,vscode&theme=dark)](https://github.com/Dawood-Developer1)
 
 </div>
 
-**Structure & styling:** HTML · CSS · Tailwind CSS  
-**Programming:** Python · PHP  
-**Database:** MySQL
+**Backend & Database:** PHP · MySQL  
+**Frontend:** HTML · CSS · JavaScript · Tailwind CSS  
+**Desktop:** Electron  
+**Tools:** Git · GitHub · VS Code
 
 ![divider](./assets/divider.svg)
 
-### `04 / SELECTED WORK`
+### `🚀 selected work`
 
-<a href="https://dawood-developer1.github.io/happy-birthday-surprise/"><strong>HAPPY BIRTHDAY SURPRISE ↗</strong></a>  
-An interactive birthday experience made to turn a heartfelt message into a memorable moment.
+**AETHER — Desktop AI Assistant**  
+An experimental Electron desktop assistant exploring desktop interaction and Windows automation.
 
-<sub>INTERACTIVE / CELEBRATION</sub>
+<sub>STATUS: IN DEVELOPMENT</sub>
 
-<br />
+**PHP / MySQL Applications**  
+Building database-backed web applications with PHP, MySQL, and modern frontend tooling.
 
-<a href="https://dawood-developer1.github.io/nexframe-portfolio/"><strong>NEXFRAME PORTFOLIO ↗</strong></a>  
-A modern portfolio experience for presenting creative work through a clear, responsive interface.
-
-<sub>PORTFOLIO / WEB EXPERIENCE</sub>
-
-<br />
-
-<div align="center">
-
-[![More work](https://img.shields.io/badge/EXPLORE-MORE_PROJECTS-FF3434?style=for-the-badge&labelColor=101010)](https://muhammad-dawood-eight.vercel.app/#projects)
-
-</div>
+<sub>FOCUS: FULL-STACK DEVELOPMENT</sub>
 
 ![divider](./assets/divider.svg)
 
-### `05 / GITHUB ACTIVITY`
+### `🐍 contribution snake`
 
 <div align="center">
 
-![GitHub contribution graph](https://ghchart.rshah.org/FF3434/Dawood-Developer1)
+![Contribution snake animation](https://raw.githubusercontent.com/Dawood-Developer1/Dawood-Developer1/output/github-contribution-grid-snake-dark.svg)
 
 </div>
 
 ![divider](./assets/divider.svg)
 
-### `06 / CONTACT`
+### `📊 contribution graph`
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/EMAIL-LET'S_TALK-FF3434?style=for-the-badge&logo=gmail&logoColor=white&labelColor=101010)](mailto:dawoodmudaser0@gmail.com)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-GET_IN_TOUCH-FF3434?style=for-the-badge&labelColor=101010)](https://muhammad-dawood-eight.vercel.app/#contact)
-
-<br />
-
-*Design. Develop. Keep learning.*
-
-<sub>MUHAMMAD DAWOOD · WEB DEVELOPER / DIGITAL CREATOR</sub>
+![GitHub contribution graph](https://ghchart.rshah.org/A78BFA/Dawood-Developer1)
 
 </div>
 
+![divider](./assets/divider.svg)
+
+### `🤝 connect`
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Dawood--Developer1-A78BFA?style=for-the-badge&logo=github&logoColor=white&labelColor=171323)](https://github.com/Dawood-Developer1)
+
+<br/>
+
+*Thanks for visiting — always learning, building, and improving.* ✦
+
+<sub>DAWOOD · OBSIDIAN EDITION</sub>
+
+</div>
