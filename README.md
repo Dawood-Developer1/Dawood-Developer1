@@ -1,9 +1,18 @@
-<!-- DAWOOD / OBSIDIAN PROFILE -->
+<!-- DAWOOD | DARK RED PROFILE EDITION -->
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=1000&color=A78BFA&background=0D0B1600&center=true&vCenter=true&width=1000&height=80&lines=Dawood;Software+Developer;Building+ideas+into+software)](https://github.com/Dawood-Developer1)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=1000&color=F05A5A&background=0D111700&center=true&vCenter=true&width=1000&height=80&lines=Muhammad+Dawood;Software+Developer;Turning+Ideas+Into+Digital+Experiences)](https://github.com/Dawood-Developer1)
 
 <img src="assets/obsidian-banner.svg" alt="Dawood — Obsidian developer banner" width="100%" />
+
+<p>
+  <a href="https://muhammad-dawood-eight.vercel.app/#home">
+    <img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-E85A5A?style=for-the-badge&labelColor=171717" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/Dawood-Developer1">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20My%20Journey-E85A5A?style=for-the-badge&logo=github&logoColor=white&labelColor=171717" alt="GitHub profile" />
+  </a>
+</p>
 
 </div>
 
@@ -13,7 +22,7 @@
 
 ### BUILDING THE DIGITAL WORLD, ONE PROJECT AT A TIME.
 
-Developer focused on practical software, thoughtful interfaces, and turning ambitious ideas into working products.
+Software developer exploring practical applications, modern interfaces, and creative ideas — turning concepts into real, working experiences.
 
 </div>
 
@@ -23,7 +32,7 @@ Developer focused on practical software, thoughtful interfaces, and turning ambi
 
 ![Who am I](./assets/whoami.svg)
 
-> *"Code. Create. Inspire."*
+> *"Code with purpose. Create with imagination. Keep improving."*
 
 ![divider](./assets/divider.svg)
 
@@ -41,24 +50,28 @@ Developer focused on practical software, thoughtful interfaces, and turning ambi
 
 </div>
 
-**Backend & Database:** PHP · MySQL  
-**Frontend:** HTML · CSS · JavaScript · Tailwind CSS  
-**Desktop:** Electron  
-**Tools:** Git · GitHub · VS Code
+| Area | Technologies |
+|---|---|
+| **Backend & Database** | PHP · MySQL |
+| **Frontend** | HTML · CSS · JavaScript · Tailwind CSS |
+| **Desktop Apps** | Electron |
+| **Tools** | Git · GitHub · VS Code |
 
 ![divider](./assets/divider.svg)
 
-### `🚀 selected work`
+### `🚀 featured projects`
 
-**AETHER — Desktop AI Assistant**  
-An experimental Electron desktop assistant exploring desktop interaction and Windows automation.
+<div align="center">
 
-<sub>STATUS: IN DEVELOPMENT</sub>
+| Project | What I'm building |
+|---|---|
+| **AETHER — Desktop AI Assistant** | An experimental Electron assistant exploring desktop interaction and Windows automation. |
+| **PHP / MySQL Applications** | Database-backed web apps with practical features and modern frontend tooling. |
+| **NEXORA — Interactive Experiences** | Creative mini-apps and occasion-based digital experiences with animation and polished UI. |
 
-**PHP / MySQL Applications**  
-Building database-backed web applications with PHP, MySQL, and modern frontend tooling.
+</div>
 
-<sub>FOCUS: FULL-STACK DEVELOPMENT</sub>
+<sub>STATUS: BUILDING · LEARNING · ITERATING</sub>
 
 ![divider](./assets/divider.svg)
 
@@ -76,7 +89,7 @@ Building database-backed web applications with PHP, MySQL, and modern frontend t
 
 <div align="center">
 
-![GitHub contribution graph](https://ghchart.rshah.org/A78BFA/Dawood-Developer1)
+![GitHub contribution graph](https://ghchart.rshah.org/E85A5A/Dawood-Developer1)
 
 </div>
 
@@ -86,12 +99,13 @@ Building database-backed web applications with PHP, MySQL, and modern frontend t
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Dawood--Developer1-A78BFA?style=for-the-badge&logo=github&logoColor=white&labelColor=171323)](https://github.com/Dawood-Developer1)
+[![GitHub](https://img.shields.io/badge/GitHub-Dawood--Developer1-E85A5A?style=for-the-badge&logo=github&logoColor=white&labelColor=171717)](https://github.com/Dawood-Developer1)
+[![Portfolio](https://img.shields.io/badge/Portfolio-muhammad--dawood-E85A5A?style=for-the-badge&logo=vercel&logoColor=white&labelColor=171717)](https://muhammad-dawood-eight.vercel.app/#home)
 
 <br/>
 
-*Thanks for visiting — always learning, building, and improving.* ✦
+*Thanks for stopping by — always learning, building, and improving.* ✦
 
-<sub>DAWOOD · OBSIDIAN EDITION</sub>
+<sub>DAWOOD · OBSIDIAN / RED EDITION</sub>
 
 </div>
