@@ -28,7 +28,7 @@ Software developer exploring practical applications, modern interfaces, and crea
 
 ![divider](./assets/divider.svg)
 
-### `👾 whoami`
+### `👤 whoami`
 
 ![Who am I](./assets/whoami.svg)
 
